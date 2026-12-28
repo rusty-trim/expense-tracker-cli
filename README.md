@@ -8,7 +8,7 @@ Expense Tracker CLI
 [
     {
         "id": <int>
-        "cost": <float>,
+        "cost": <int>,
         "category": <str>,
         "description": <str>,
         "date": <str>
