@@ -5,19 +5,18 @@ Expense Tracker CLI
 
 ### Structure of JSON
 ```json
-[
-    {
-        "id": <int>
+{
+    "id:<str>": {
+        "description": <str>,
         "cost": <int>,
         "category": <str>,
-        "description": <str>,
         "date": <str>
-    }
-]
+    },
+}
 ```
 
 ### Commands
-`add description={str} cost={float} category={str} date={date}`
+`add description={str} cost={float} category={str} date={date}`: add a new expense
 `list date?={date} category?={str} page?={1} limit?={10}>`: list expenses
 `delete id={int}`: Delete an expense
 `summarize date={date}`: Summarize cost for each category

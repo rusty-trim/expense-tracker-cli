@@ -1,6 +1,7 @@
+from datetime import date
+
 class Expense:
-    def __init__(self, id: int, cost: int, category: str, description: str, date: str):
-        self.id = id,
+    def __init__(self, cost: int, category: str, description: str, date: date):
         self.cost = cost
         self.category = category
         self.description = description

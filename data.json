@@ -1,0 +1,11 @@
+{
+    "counter": 1,
+    "expenses": {
+        "1": {
+            "cost": 599,
+            "category": "Test",
+            "description": "Test",
+            "date": "2026-12-28"
+        }
+    }
+}
