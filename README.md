@@ -1,17 +1,19 @@
-#
-Expense Tracker CLI
+# Expense Tracker CLI
 
 ## Project Specs
 
 ### Structure of JSON
 ```json
 {
-    "id:<str>": {
-        "description": <str>,
-        "cost": <int>,
-        "category": <str>,
-        "date": <str>
-    },
+    "counter": <int>,
+    "expenses": {
+        "id:<str>": {
+            "description": <str>,
+            "cost": <int>,
+            "category": <str>,
+            "date": <str>
+        },
+    }
 }
 ```
 
