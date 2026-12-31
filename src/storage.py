@@ -23,7 +23,7 @@ def serialize(tracker: ExpenseTracker):
 def deserialize(tracker: ExpenseTracker, data: dict[str, Any]) -> ExpenseTracker:
     tracker.counter = data["counter"]
     tracker.expenses = { 
-        expense_id: Expense(
+        int(expense_id): Expense(
             expense["cost"], 
             expense["category"], 
             expense["description"], 
