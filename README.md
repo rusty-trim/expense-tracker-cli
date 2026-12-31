@@ -19,7 +19,7 @@
 
 ### Commands
 - `add description={str} cost={float} category={str} date={date}`: add a new expense
-- `list`: list expenses
+- `list date={str} page={int} limit={int}`: list expenses
 - `delete id={int}`: Delete an expense
 - `summarize date={date}`: Summarize cost for each category
 
