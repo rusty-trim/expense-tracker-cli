@@ -35,18 +35,17 @@ class ExpenseTracker:
         start = (page - 1) * limit
         end = start + limit
 
-        for (expense_id, expense) in list(self.expenses.items())[start:end]:
-            if category and expense_date:
-                if expense.category == category and expense.date >= expense_date:
-                    print(f"{expense_id:^{len('id') * 2}}{expense}")
-            elif (category):
-                if expense.category == category:
-                    print(f"{expense_id:^{len('id') * 2}}{expense}")
-            elif (expense_date):
-                if expense.date >= expense_date:
-                    print(f"{expense_id:^{len('id') * 2}}{expense}")
-            else:
-                print(f"{expense_id:^{len('id') * 2}}{expense}")
+        data = list(self.expenses.items())
+
+        if category and expense_date:
+            data = [item for item in data if item[1].category == category and item[1].date >= expense_date]
+        elif category:
+            data = [item for item in data if item[1].category == category]
+        elif expense_date:
+            data = [item for item in data if item[1].date >= expense_date]
+
+        for (expense_id, expense) in data[start:end]:
+            print(f"{expense_id:^{len('id') * 2}}{expense}")
 
     def delete_expense(self, expense_id: int):
         try:
